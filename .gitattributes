@@ -1,0 +1,5 @@
+*.cubemap filter=lfs diff=lfs merge=lfs -text
+DyLib filter=lfs diff=lfs merge=lfs -text
+.dylib filter=lfs diff=lfs merge=lfs -text
+*.dylib filter=lfs diff=lfs merge=lfs -text
+*ArtifactDb filter=lfs diff=lfs merge=lfs -text
